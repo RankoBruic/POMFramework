@@ -11,6 +11,7 @@ public class LogInPage extends BasePage {
     private By passwordInputField = By.id("password");
     private By loginBtn = By.id("login-button");
     private By errorMsg = By.cssSelector("[data-test='error']");
+    private By example = By.id("example");
 
     public LogInPage(WebDriver driver, Duration timeout) {
         super(driver, timeout);
